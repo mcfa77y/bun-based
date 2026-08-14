@@ -1,15 +1,29 @@
-# git-watch-workflow
+# bun-based
 
-To install dependencies:
+A minimal boilerplate for Bun projects with TypeScript and ESLint (antfu) linting preconfigured.
+
+## Usage
+
+Install dependencies:
 
 ```bash
 bun install
 ```
 
-To run:
+Run:
 
 ```bash
-bun run index.ts
+bun run start
 ```
 
-This project was created using `bun init` in bun v1.3.14. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+Lint:
+
+```bash
+bun run lint
+```
+
+Lint and auto-fix:
+
+```bash
+bun run lint:fix
+```
